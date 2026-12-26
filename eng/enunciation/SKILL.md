@@ -93,13 +93,13 @@ only in the HTML display text and nav labels.
      ```
    Keep nodes and links in the same order (Monophthongs → Diphthongs → Consonants).
 
-7. **Upload audio files** to Cloudflare at `https://languages.rmlives.com/eng/phonetics/<sound>/`
+7. **Upload audio files** to Cloudflare at `https://languages.rmlives.com/eng/enunciation/<sound>/`
    named `01.m4a`, `02.m4a`, … matching the table row order.
 
 ## Audio script pattern
 
 ```js
-const audioBase = "https://languages.rmlives.com/eng/phonetics/<sound>/";
+const audioBase = "https://languages.rmlives.com/eng/enunciation/<sound>/";
 const count = 20;   // ← change to match number of words
 for (let i = 1; i <= count; i++) {
   const audio = document.createElement("audio");
@@ -185,7 +185,7 @@ for (let i = 1; i <= count; i++) {
     <div id="navbar"></div>
     <script
       type="module"
-      src="../../../assets/js/nav-enun-eng.js?v=260622"
+      src="../../../assets/js/nav-enun-eng.js?v=261226"
     ></script>
 
     <!-- Main Content Area -->
@@ -226,7 +226,7 @@ for (let i = 1; i <= count; i++) {
 
     <!-- Audio elements generated from Cloudflare directory -->
     <script>
-      const audioBase = "https://languages.rmlives.com/eng/phonetics/ae/";   // ← change
+      const audioBase = "https://languages.rmlives.com/eng/enunciation/ae/";   // ← change
       const count = 20;   // ← change to match number of rows
       for (let i = 1; i <= count; i++) {
         const audio = document.createElement("audio");
