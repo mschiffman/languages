@@ -134,6 +134,12 @@ document.getElementById("navbar").innerHTML = `
           <a href="${enunPrefix}r/index.html" class="sidebar-link">
             <i class="bi bi-headphones"></i> /r/ red
           </a>
+          <a href="${enunPrefix}th/index.html" class="sidebar-link">
+            <i class="bi bi-headphones"></i> /θ/ think
+          </a>
+          <a href="${enunPrefix}dh/index.html" class="sidebar-link">
+            <i class="bi bi-headphones"></i> /ð/ this
+          </a>
         </div>
       </div>
       <div class="sidebar-dropdown close">

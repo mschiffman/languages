@@ -196,7 +196,7 @@ for (let i = 1; i <= count; i++) {
     <div id="navbar"></div>
     <script
       type="module"
-      src="../../../assets/js/nav-enun-eng.js?v=261227c"
+      src="../../../assets/js/nav-enun-eng.js?v=261227d"
     ></script>
 
     <!-- Main Content Area -->
