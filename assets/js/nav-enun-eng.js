@@ -136,6 +136,25 @@ document.getElementById("navbar").innerHTML = `
           </a>
         </div>
       </div>
+      <div class="sidebar-dropdown close">
+        <button
+          class="sidebar-dropdown-toggle"
+          type="button"
+          aria-expanded="true"
+          aria-controls="word-endings"
+        >
+          <span class="toggle-label">
+            <i class="bi bi-calendar3"></i>
+            Word Endings
+          </span>
+          <i class="bi bi-chevron-right toggle-icon"></i>
+        </button>
+        <div id="word-endings" class="sidebar-submenu">
+          <a href="${enunPrefix}end-y/index.html" class="sidebar-link">
+            <i class="bi bi-headphones"></i> -y happy
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 `;

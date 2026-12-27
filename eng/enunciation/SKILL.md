@@ -53,6 +53,16 @@ only in the HTML display text and nav labels.
 | /dʒ/ | judge | `dj` |
 | /ŋ/ | ring | `ng` |
 
+### Word ending folders
+Grouped by how the word ends, not by a single sound. Prefix the folder with `end-`.
+
+| Ending | IPA | Example | Folder |
+|--------|-----|---------|--------|
+| -y | /i/ | happy | `end-y` |
+| consonant + ry | /ri/ | hungry | `end-ry` |
+| -ly | /li/ | slowly | `end-ly` |
+| -ing | /ɪŋ/ | morning | `end-ing` |
+
 ## Steps to add a new sound
 
 1. **Copy** `e/index.html` into a new folder (e.g. `ae/index.html`).
@@ -76,7 +86,7 @@ only in the HTML display text and nav labels.
 4. **Update `count`** in the audio script to match the number of rows.
 
 5. **Add the sound link** to `assets/js/nav-enun-eng.js` under the correct section
-   (Monophthongs / Diphthongs / Consonants).
+   (Monophthongs / Diphthongs / Consonants / Word Endings).
 
 6. **Add a node and link** to `english.html` at the root of `languages/`:
    - In `graphData.nodes`, insert a new entry under the "Enunciation children" comment:
@@ -92,7 +102,7 @@ only in the HTML display text and nav labels.
      ```js
      { source: "Enunciation", target: "/ɪ/ bit" },
      ```
-   Keep nodes and links in the same order (Monophthongs → Diphthongs → Consonants).
+   Keep nodes and links in the same order (Monophthongs → Diphthongs → Consonants → Word Endings).
 
 7. **Upload audio files** to Cloudflare at `https://languages.rmlives.com/eng/enunciation/<sound>/`
    named `01.m4a`, `02.m4a`, … matching the table row order.
@@ -186,7 +196,7 @@ for (let i = 1; i <= count; i++) {
     <div id="navbar"></div>
     <script
       type="module"
-      src="../../../assets/js/nav-enun-eng.js?v=261227"
+      src="../../../assets/js/nav-enun-eng.js?v=261227b"
     ></script>
 
     <!-- Main Content Area -->
