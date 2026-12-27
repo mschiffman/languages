@@ -59,7 +59,7 @@ Grouped by how the word ends, not by a single sound. Prefix the folder with `end
 | Ending | IPA | Example | Folder |
 |--------|-----|---------|--------|
 | -y | /i/ | happy | `end-y` |
-| consonant + ry | /ri/ | hungry | `end-ry` |
+| -ry | /ri/ | hungry | `end-ry` |
 | -ly | /li/ | slowly | `end-ly` |
 | -ing | /ɪŋ/ | morning | `end-ing` |
 
@@ -196,7 +196,7 @@ for (let i = 1; i <= count; i++) {
     <div id="navbar"></div>
     <script
       type="module"
-      src="../../../assets/js/nav-enun-eng.js?v=261227b"
+      src="../../../assets/js/nav-enun-eng.js?v=261227c"
     ></script>
 
     <!-- Main Content Area -->

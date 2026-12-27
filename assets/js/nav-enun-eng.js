@@ -153,6 +153,9 @@ document.getElementById("navbar").innerHTML = `
           <a href="${enunPrefix}end-y/index.html" class="sidebar-link">
             <i class="bi bi-headphones"></i> -y happy
           </a>
+          <a href="${enunPrefix}end-ry/index.html" class="sidebar-link">
+            <i class="bi bi-headphones"></i> -ry hungry
+          </a>
         </div>
       </div>
     </div>
