@@ -60,7 +60,7 @@ Grouped by how the word ends, not by a single sound. Prefix the folder with `end
 |--------|-----|---------|--------|
 | -y | /i/ | happy | `end-y` |
 | -ry | /ri/ | hungry | `end-ry` |
-| -ly | /li/ | slowly | `end-ly` |
+| -ly | /li/ | quickly | `end-ly` |
 | -ing | /ɪŋ/ | morning | `end-ing` |
 
 ## Steps to add a new sound
@@ -196,7 +196,7 @@ for (let i = 1; i <= count; i++) {
     <div id="navbar"></div>
     <script
       type="module"
-      src="../../../assets/js/nav-enun-eng.js?v=261227d"
+      src="../../../assets/js/nav-enun-eng.js?v=261227e"
     ></script>
 
     <!-- Main Content Area -->
