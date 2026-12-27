@@ -44,6 +44,7 @@ only in the HTML display text and nav labels.
 ### Consonant folders
 | IPA | Example | Folder |
 |-----|---------|--------|
+| /r/ | red | `r` |
 | /θ/ | think | `th` |
 | /ð/ | this | `dh` |
 | /ʃ/ | she | `sh` |
@@ -185,7 +186,7 @@ for (let i = 1; i <= count; i++) {
     <div id="navbar"></div>
     <script
       type="module"
-      src="../../../assets/js/nav-enun-eng.js?v=261226"
+      src="../../../assets/js/nav-enun-eng.js?v=261227"
     ></script>
 
     <!-- Main Content Area -->

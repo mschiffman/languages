@@ -117,6 +117,25 @@ document.getElementById("navbar").innerHTML = `
           </a>
         </div>
       </div>
+      <div class="sidebar-dropdown close">
+        <button
+          class="sidebar-dropdown-toggle"
+          type="button"
+          aria-expanded="true"
+          aria-controls="consonants"
+        >
+          <span class="toggle-label">
+            <i class="bi bi-calendar3"></i>
+            Consonants
+          </span>
+          <i class="bi bi-chevron-right toggle-icon"></i>
+        </button>
+        <div id="consonants" class="sidebar-submenu">
+          <a href="${enunPrefix}r/index.html" class="sidebar-link">
+            <i class="bi bi-headphones"></i> /r/ red
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 `;
