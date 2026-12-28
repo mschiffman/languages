@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pronunciation Practice</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-CHXHM9CZKM"
+    ></script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-CHXHM9CZKM");
+    </script>
+
+    <!-- Favicons -->
+    <link href="/img/favicon.png" rel="icon" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/pron.css" />
+  </head>
+
+  <body>
+    <!-- Hamburger Menu Button -->
+    <button class="hamburger-btn" id="hamburgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Left Sidebar Navigation -->
+    <div id="navbar"></div>
+    <script type="module" src="/assets/js/nav-eng-pron.js"></script>
+
+    <!-- Main Content Area -->
+
+    <div class="main-content">
+      <div class="top-header">
+        <h1>Economist - Country of the Year 2025 (Part 2)</h1>
+      </div>
+
+      <div class="content-container">
+        <!-- Audio Player Button -->
+        <div class="mb-4">
+          <button id="openAudio" class="btn-audio">
+            <i class="bi bi-play-circle"></i> Open Audio Player
+          </button>
+        </div>
+
+        <!-- Draggable Audio Player Window -->
+        <div id="audioPlayerWindow">
+          <div id="audioPlayerHeader">
+            <span><i class="bi bi-music-note-beamed"></i> Audio Player</span>
+            <button id="closeAudio">&times;</button>
+          </div>
+          <div id="audioPlayerControls">
+            <button id="playBtn" title="Play">&#9658;</button>
+            <button id="pauseBtn" title="Pause">&#10074;&#10074;</button>
+            <button id="stopBtn" title="Stop">&#9632;</button>
+          </div>
+          <div id="progressContainer">
+            <input
+              type="range"
+              id="progressBar"
+              min="0"
+              max="100"
+              step="0.1"
+              value="0"
+              class="form-range"
+            />
+          </div>
+          <audio
+            id="audioElement"
+            src="https://languages.rmlives.com/rfi/261228/audio.mp3"
+          ></audio>
+        </div>
+
+        <!-- Main Text Content -->
+
+        <p style="color: brown; font-size: 1.1em">
+          <i>Click anywhere in the paragraph to hear the pronunciation</i>.
+        </p>
+
+        <div class="content-box" id="main-text">
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio1')">
+              Argentina could still fail.</span
+            >
+            <span class="chunk" onclick="playAudio('audio2')">
+              The Peronists who misruled it</span
+            >
+            <span class="chunk" onclick="playAudio('audio3')">
+              for generations</span
+            >
+            <span class="chunk" onclick="playAudio('audio4')">
+              are itching to return,</span
+            >
+            <span class="chunk" onclick="playAudio('audio5')">
+              should Mr Milei stumble.</span
+            >
+            <span class="chunk" onclick="playAudio('audio6')">
+              And the president has many flaws:</span
+            >
+            <span class="chunk" onclick="playAudio('audio7')">
+              he is intolerant of critics</span
+            >
+            <span class="chunk" onclick="playAudio('audio8')">
+              and beset by corruption scandals.</span
+            >
+            <span class="chunk" onclick="playAudio('audio9')">
+              But if his reforms are sustained,</span
+            >
+            <span class="chunk" onclick="playAudio('audio10')">
+              they could permanently alter</span
+            >
+            <span class="chunk" onclick="playAudio('audio11')">
+              Argentina’s trajectory—</span
+            >
+            <span class="chunk" onclick="playAudio('audio12')">
+              and give hope to economic reformers everywhere.</span
+            >
+          </p>
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio13')">
+              Syria’s improvement, by contrast,</span
+            >
+            <span class="chunk" onclick="playAudio('audio14')">
+              has been political.</span
+            >
+            <span class="chunk" onclick="playAudio('audio15')">
+              Little more than a year ago</span
+            >
+            <span class="chunk" onclick="playAudio('audio16')">
+              it was ruled</span
+            >
+            <span class="chunk" onclick="playAudio('audio17')">
+              by Bashar al-Assad,</span
+            >
+            <span class="chunk" onclick="playAudio('audio18')">
+              an odious dictator</span
+            >
+            <span class="chunk" onclick="playAudio('audio19')">
+              backed by Iran and Russia.</span
+            >
+            <span class="chunk" onclick="playAudio('audio20')">
+              His jails were stuffed with</span
+            >
+            <span class="chunk" onclick="playAudio('audio21')">
+              political prisoners,</span
+            >
+            <span class="chunk" onclick="playAudio('audio22')">
+              and dissent was punished with</span
+            >
+            <span class="chunk" onclick="playAudio('audio23')">
+              torture or death.</span
+            >
+            <span class="chunk" onclick="playAudio('audio24')">
+              Thirteen years of civil war</span
+            >
+            <span class="chunk" onclick="playAudio('audio25')">
+              had claimed more than</span
+            >
+            <span class="chunk" onclick="playAudio('audio26')">
+              half a million lives.</span
+            >
+            <span class="chunk" onclick="playAudio('audio27')">
+              Mr Assad’s forces</span
+            >
+            <span class="chunk" onclick="playAudio('audio28')">
+              had used chemical weapons</span
+            >
+            <span class="chunk" onclick="playAudio('audio29')">
+              and barrel bombs</span
+            >
+            <span class="chunk" onclick="playAudio('audio30')">
+              indiscriminately on civilians.</span
+            >
+            <span class="chunk" onclick="playAudio('audio31')">
+              More than 6m people</span
+            >
+            <span class="chunk" onclick="playAudio('audio32')">
+              had fled from the country.</span
+            >
+          </p>
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio33')">
+              Then, in early December</span
+            >
+            <span class="chunk" onclick="playAudio('audio34')">
+              2024,</span
+            >
+            <span class="chunk" onclick="playAudio('audio35')">
+              the tyrant was himself</span
+            >
+            <span class="chunk" onclick="playAudio('audio36')">
+              forced to flee</span
+            >
+            <span class="chunk" onclick="playAudio('audio37')">
+              as rebels seized power.</span
+            >
+            <span class="chunk" onclick="playAudio('audio38')">
+              When we were choosing</span
+            >
+            <span class="chunk" onclick="playAudio('audio39')">
+              that year’s country of the year,</span
+            >
+            <span class="chunk" onclick="playAudio('audio40')">
+              it was too soon to have an idea</span
+            >
+            <span class="chunk" onclick="playAudio('audio41')">
+              of how the new Syria might look.</span
+            >
+            <span class="chunk" onclick="playAudio('audio42')">
+              Its ruler,</span
+            >
+            <span class="chunk" onclick="playAudio('audio43')">
+              Ahmed al-Sharaa,</span
+            >
+            <span class="chunk" onclick="playAudio('audio44')">
+              was a jihadist.</span
+            >
+            <span class="chunk" onclick="playAudio('audio45')">
+              Many feared he would impose</span
+            >
+            <span class="chunk" onclick="playAudio('audio46')">
+              a grim Islamist theocracy,</span
+            >
+            <span class="chunk" onclick="playAudio('audio47')">
+              or that Syria would collapse into chaos.</span
+            >
+            <span class="chunk" onclick="playAudio('audio48')">
+              In fact,</span
+            >
+            <span class="chunk" onclick="playAudio('audio49')">
+              neither has happened.</span
+            >
+            <span class="chunk" onclick="playAudio('audio50')">
+              Women are not obliged</span
+            >
+            <span class="chunk" onclick="playAudio('audio51')">
+              to cover up</span
+            >
+            <span class="chunk" onclick="playAudio('audio52')">
+              or stay at home.</span
+            >
+            <span class="chunk" onclick="playAudio('audio53')">
+              Entertainment</span
+            >
+            <span class="chunk" onclick="playAudio('audio54')">
+              and, yes, alcohol are allowed.</span
+            >
+            <span class="chunk" onclick="playAudio('audio55')">
+              Mr Sharaa</span
+            >
+            <span class="chunk" onclick="playAudio('audio56')">
+              has brought about a series of</span
+            >
+            <span class="chunk" onclick="playAudio('audio57')">
+              positive surprises,</span
+            >
+            <span class="chunk" onclick="playAudio('audio58')">
+              holding the country together</span
+            >
+            <span class="chunk" onclick="playAudio('audio59')">
+              and forging good relations</span
+            >
+            <span class="chunk" onclick="playAudio('audio60')">
+              with America</span
+            >
+            <span class="chunk" onclick="playAudio('audio61')">
+              and the Gulf states.</span
+            >
+            <span class="chunk" onclick="playAudio('audio62')">
+              As Western sanctions are relaxed,</span
+            >
+            <span class="chunk" onclick="playAudio('audio63')">
+              the economy is starting to recover, too.</span
+            >
+          </p>
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio64')">
+              Huge problems remain.</span
+            >
+            <span class="chunk" onclick="playAudio('audio65')">
+              Militias carried out</span
+            >
+            <span class="chunk" onclick="playAudio('audio66')">
+              two atrocious local massacres</span
+            >
+            <span class="chunk" onclick="playAudio('audio67')">
+              of minorities,</span
+            >
+            <span class="chunk" onclick="playAudio('audio68')">
+              in which 2,000 people died.</span
+            >
+            <span class="chunk" onclick="playAudio('audio69')">
+              Mr Sharaa rules in a clannish way,</span
+            >
+            <span class="chunk" onclick="playAudio('audio70')">
+              and in such a fragile country</span
+            >
+            <span class="chunk" onclick="playAudio('audio71')">
+              much could still go wrong.</span
+            >
+          </p>
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio72')">
+              Nonetheless,</span
+            >
+            <span class="chunk" onclick="playAudio('audio73')">
+              Syria in 2025</span
+            >
+            <span class="chunk" onclick="playAudio('audio74')">
+              is far happier</span
+            >
+            <span class="chunk" onclick="playAudio('audio75')">
+              and more peaceful</span
+            >
+            <span class="chunk" onclick="playAudio('audio76')">
+              than it was in 2024.</span
+            >
+            <span class="chunk" onclick="playAudio('audio77')">
+              Fear is no longer universal.</span
+            >
+            <span class="chunk" onclick="playAudio('audio78')">
+              Life is not easy,</span
+            >
+            <span class="chunk" onclick="playAudio('audio79')">
+              but it is more or less normal</span
+            >
+            <span class="chunk" onclick="playAudio('audio80')">
+              for most people.</span
+            >
+            <span class="chunk" onclick="playAudio('audio81')">
+              Voting with their feet,</span
+            >
+            <span class="chunk" onclick="playAudio('audio82')">
+              some 3m Syrians</span
+            >
+            <span class="chunk" onclick="playAudio('audio83')">
+              have returned home.</span
+            >
+            <span class="chunk" onclick="playAudio('audio84')">
+              Our choice</span
+            >
+            <span class="chunk" onclick="playAudio('audio85')">
+              goes to Syria, too.</span
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden Audio Elements (generated by script below) -->
+    <div id="hiddenAudioContainer"></div>
+    <script>
+      (function () {
+        const base = "https://languages.rmlives.com/rfi/261228/";
+        const container = document.getElementById("hiddenAudioContainer");
+        for (let i = 1; i <= 85; i++) {
+          const num = String(i).padStart(2, "0");
+          const audio = document.createElement("audio");
+          audio.id = "audio" + i;
+          audio.src = base + num + ".mp3";
+          container.appendChild(audio);
+        }
+      })();
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script type="module" src="/assets/js/pron.js"></script>
+  </body>
+</html>
