@@ -1149,9 +1149,33 @@
             level: 2,
             url: "eng/expressions/emergency.html",
           },
+
+          // Eng children
+          {
+            id: "Pronunciation",
+            group: 10,
+            level: 1,
+          },
+
+          // Pronunciation children
+          {
+            id: "251218",
+            group: 10,
+            level: 2,
+            url: "eng/pron/251218/index.html",
+          },
+          {
+            id: "261228",
+            group: 10,
+            level: 2,
+            url: "eng/pron/261228/index.html",
+          },
         ],
         links: [
           { source: "Eng", target: "Enunciation" },
+          { source: "Eng", target: "Pronunciation" },
+          { source: "Pronunciation", target: "251218" },
+          { source: "Pronunciation", target: "261228" },
           { source: "Eng", target: "stories" },
           { source: "Eng", target: "Vocab" },
           { source: "Eng", target: "expressions" },
@@ -1373,7 +1397,10 @@
             .on("end", dragended),
         );
 
-      const baseColor = d3.scaleOrdinal(d3.schemeCategory10);
+      const baseColor = d3.scaleOrdinal([
+        ...d3.schemeCategory10,
+        "#a7f3d0", // 11th colour, for Pronunciation
+      ]);
       const color = (group) => baseColor(group);
 
       node

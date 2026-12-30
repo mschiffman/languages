@@ -45,7 +45,7 @@ document.getElementById("navbar").innerHTML = `
         <i class="bi bi-chevron-right toggle-icon"></i>
       </button>
       <div id="sidebar-E2025" class="sidebar-submenu">
-        <a href="/eng/pron/E251218/index.html" class="sidebar-link">
+        <a href="/eng/pron/251218/index.html" class="sidebar-link">
           <i class="bi bi-calendar"></i> Economist 12/18/25
         </a>
       </div>
