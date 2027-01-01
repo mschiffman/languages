@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pronunciation Practice</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-CHXHM9CZKM"
+    ></script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-CHXHM9CZKM");
+    </script>
+
+    <!-- Favicons -->
+    <link href="/img/favicon.png" rel="icon" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/pron.css" />
+  </head>
+
+  <body>
+    <!-- Hamburger Menu Button -->
+    <button class="hamburger-btn" id="hamburgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Left Sidebar Navigation -->
+    <div id="navbar"></div>
+    <script type="module" src="/assets/js/nav-eng-pron.js"></script>
+
+    <!-- Main Content Area -->
+
+    <div class="main-content">
+      <div class="top-header">
+        <h1>Economist - Venezuela’s 100-year territorial dispute is back in court</h1>
+      </div>
+
+      <div class="content-container">
+        <!-- Audio Player Button -->
+        <div class="mb-4">
+          <button id="openAudio" class="btn-audio">
+            <i class="bi bi-play-circle"></i> Open Audio Player
+          </button>
+        </div>
+
+        <!-- Draggable Audio Player Window -->
+        <div id="audioPlayerWindow">
+          <div id="audioPlayerHeader">
+            <span><i class="bi bi-music-note-beamed"></i> Audio Player</span>
+            <button id="closeAudio">&times;</button>
+          </div>
+          <div id="audioPlayerControls">
+            <button id="playBtn" title="Play">&#9658;</button>
+            <button id="pauseBtn" title="Pause">&#10074;&#10074;</button>
+            <button id="stopBtn" title="Stop">&#9632;</button>
+          </div>
+          <div id="progressContainer">
+            <input
+              type="range"
+              id="progressBar"
+              min="0"
+              max="100"
+              step="0.1"
+              value="0"
+              class="form-range"
+            />
+          </div>
+          <audio
+            id="audioElement"
+            src="https://languages.rmlives.com/rfi/270101/audio.mp3"
+          ></audio>
+        </div>
+
+        <!-- Main Text Content -->
+
+        <p style="color: brown; font-size: 1.1em">
+          <i>Click anywhere in the paragraph to hear the pronunciation</i>.
+        </p>
+
+        <div class="content-box" id="main-text">
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio1')">
+              On May 4th,</span
+            >
+            <span class="chunk" onclick="playAudio('audio2')">
+              the International Court of Justice,</span
+            >
+            <span class="chunk" onclick="playAudio('audio3')">
+              or ICJ, in The Hague,</span
+            >
+            <span class="chunk" onclick="playAudio('audio4')">
+              opened hearings on a territorial dispute</span
+            >
+            <span class="chunk" onclick="playAudio('audio5')">
+              that has dragged on</span
+            >
+            <span class="chunk" onclick="playAudio('audio6')">
+              for more than a century.</span
+            >
+            <span class="chunk" onclick="playAudio('audio7')">
+              Venezuela</span
+            >
+            <span class="chunk" onclick="playAudio('audio8')">
+              claims the Essequibo region—</span
+            >
+            <span class="chunk" onclick="playAudio('audio9')">
+              160,000 square kilometres</span
+            >
+            <span class="chunk" onclick="playAudio('audio10')">
+              of rainforest and villages</span
+            >
+            <span class="chunk" onclick="playAudio('audio11')">
+              on its eastern border</span
+            >
+            <span class="chunk" onclick="playAudio('audio12')">
+              which makes up two-thirds of</span
+            >
+            <span class="chunk" onclick="playAudio('audio13')">
+              neighbouring Guyana—</span
+            >
+            <span class="chunk" onclick="playAudio('audio14')">
+              as its own.</span
+            >
+            <span class="chunk" onclick="playAudio('audio15')">
+              Guyana calls the claim</span
+            >
+            <span class="chunk" onclick="playAudio('audio16')">
+              meritless and says</span
+            >
+            <span class="chunk" onclick="playAudio('audio17')">
+              Essequibo’s population of</span
+            >
+            <span class="chunk" onclick="playAudio('audio18')">
+              some 140,000</span
+            >
+            <span class="chunk" onclick="playAudio('audio19')">
+              has never expressed interest</span
+            >
+            <span class="chunk" onclick="playAudio('audio20')">
+              in becoming Venezuelan.</span
+            >
+          </p>
+          <p class="text-content">
+            <span class="chunk" onclick="playAudio('audio21')">
+              The dispute stems from</span
+            >
+            <span class="chunk" onclick="playAudio('audio22')">
+              the 19th century.</span
+            >
+            <span class="chunk" onclick="playAudio('audio23')">
+              Britain,</span
+            >
+            <span class="chunk" onclick="playAudio('audio24')">
+              then the colonial administrator of</span
+            >
+            <span class="chunk" onclick="playAudio('audio25')">
+              British Guiana,</span
+            >
+            <span class="chunk" onclick="playAudio('audio26')">
+              and newly independent Venezuela</span
+            >
+            <span class="chunk" onclick="playAudio('audio27')">
+              made conflicting claims</span
+            >
+            <span class="chunk" onclick="playAudio('audio28')">
+              to the largely unexplored land</span
+            >
+            <span class="chunk" onclick="playAudio('audio29')">
+              west of the Essequibo River.</span
+            >
+            <span class="chunk" onclick="playAudio('audio30')">
+              In 1899,</span
+            >
+            <span class="chunk" onclick="playAudio('audio31')">
+              a five-judge tribunal,</span
+            >
+            <span class="chunk" onclick="playAudio('audio32')">
+              two Americans, two British and a Russian,</span
+            >
+            <span class="chunk" onclick="playAudio('audio33')">
+              settled the current border</span
+            >
+            <span class="chunk" onclick="playAudio('audio34')">
+              with compromise on both sides.</span
+            >
+            <span class="chunk" onclick="playAudio('audio35')">
+              For decades after,</span
+            >
+            <span class="chunk" onclick="playAudio('audio36')">
+              Venezuela accepted the decision.</span
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden Audio Elements (generated by script below) -->
+    <div id="hiddenAudioContainer"></div>
+    <script>
+      (function () {
+        const base = "https://languages.rmlives.com/rfi/270101/";
+        const container = document.getElementById("hiddenAudioContainer");
+        for (let i = 1; i <= 36; i++) {
+          const num = String(i).padStart(2, "0");
+          const audio = document.createElement("audio");
+          audio.id = "audio" + i;
+          audio.src = base + num + ".mp3";
+          container.appendChild(audio);
+        }
+      })();
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script type="module" src="/assets/js/pron.js"></script>
+  </body>
+</html>

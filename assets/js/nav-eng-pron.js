@@ -17,6 +17,25 @@ document.getElementById("navbar").innerHTML = `
         class="sidebar-dropdown-toggle"
         type="button"
         aria-expanded="true"
+        aria-controls="sidebar-E2027"
+      >
+        <span class="toggle-label">
+          <i class="bi bi-calendar3"></i>
+          2027
+        </span>
+        <i class="bi bi-chevron-right toggle-icon"></i>
+      </button>
+      <div id="sidebar-E2027" class="sidebar-submenu">
+        <a href="/eng/pron/270101/index.html" class="sidebar-link">
+          <i class="bi bi-calendar"></i> Economist 01/01/27
+        </a>
+      </div>
+    </div>
+    <div class="sidebar-dropdown close">
+      <button
+        class="sidebar-dropdown-toggle"
+        type="button"
+        aria-expanded="true"
         aria-controls="sidebar-E2026"
       >
         <span class="toggle-label">
